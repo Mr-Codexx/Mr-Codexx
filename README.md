@@ -1,5 +1,13 @@
-# 🚀 **Sachin Sharma (Mr-Codexx)**
-### **Automation Engineer • Full-Stack Developer • SCM Module SME**
+<h1 align="center">
+  <strong>𝑺𝒂𝒄𝒉𝒊𝒏 𝑺𝒉𝒂𝒓𝒎𝒂</strong>
+</h1>
+<p align="center">
+  <em>(ᴍʀ-ᴄᴏᴅᴇxx)</em>
+</p>
+<p align="center">
+  <strong>⚙️ Automation Engineer • 💻 Full-Stack Developer • 🏥 ERP SCM Expert</strong>
+</p>
+
 
 <div align="center">
 
@@ -65,33 +73,26 @@
 
 ## 📈 **GitHub Analytics**
 
-<div align="center" class="github-stats">
+<div align="center">
 
-<!-- GitHub Stats -->
-<div class="stats-container">
-  <img src="https://github-readme-stats.vercel.app/api?username=Mr-Codexx&show_icons=true&theme=radical&hide_border=true&include_all_commits=true&count_private=true&line_height=27" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mr-Codexx&layout=compact&theme=radical&hide_border=true&langs_count=8" alt="Top Languages" />
-</div>
-
-<!-- GitHub Streak -->
-<div class="streak-container">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Mr-Codexx&theme=radical&hide_border=true&fire=DD2727&ring=DD2727" alt="GitHub Streak" />
-</div>
-
+<!-- GitHub Summary Card -->
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Mr-Codexx&theme=github_dark" width="100%" />
 </div>
 
 ---
+
 
 ## 📫 **Connect With Me**
 
 <div align="center" class="connect-links">
 
-[![Email](https://img.shields.io/badge/Email-mr--sachinsharma.dev@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white&style=flat-square&border-radius=15px)](mailto:mr-sachinsharma.dev@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Sachin_Sharma-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&style=flat-square&border-radius=15px)](https://www.linkedin.com/in/mr-sachinsharma)
-[![GitHub](https://img.shields.io/badge/GitHub-Mr--Codexx-181717?style=for-the-badge&logo=github&logoColor=white&style=flat-square&border-radius=15px)](https://github.com/Mr-Codexx)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Coming_Soon-FF7139?style=for-the-badge&logo=vercel&logoColor=white&style=flat-square&border-radius=15px)](https://github.com/Mr-Codexx)
+[![Email](https://img.shields.io/badge/Email-mr--sachinsharma.dev@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white&border-radius=15px)](mailto:mr-sachinsharma.dev@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Sachin_Sharma-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&border-radius=15px)](https://www.linkedin.com/in/mr-sachinsharma)
+[![GitHub](https://img.shields.io/badge/GitHub-Mr--Codexx-181717?style=for-the-badge&logo=github&logoColor=white&border-radius=15px)](https://github.com/Mr-Codexx)
+[![Portfolio](https://img.shields.io/badge/Portfolio-IamSachin-FF7139?style=for-the-badge&logo=vercel&logoColor=white&border-radius=15px)](https://iamsachin.vercel.app/)
 
 </div>
+
 
 ---
 
